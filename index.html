@@ -484,6 +484,76 @@
       line-height: 1;
     }
 
+    /* ==========================================================================
+       7. PARENTS & FAMILY LINEAGE SECTION
+       ========================================================================== */
+    .formal-family-box {
+      max-width: 480px;
+      margin: 0 auto 24px;
+      padding: 22px 18px;
+      background: linear-gradient(180deg, #FFFDF9 0%, #FDF6F0 100%);
+      border: 1px solid rgba(198, 163, 85, 0.42);
+      border-radius: 22px;
+      box-shadow: 0 8px 22px rgba(198, 163, 85, 0.1);
+      position: relative;
+    }
+
+    .formal-blessings {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--sage-green);
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .family-person-name {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      line-height: 1.2;
+    }
+
+    .family-parents-line {
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+      line-height: 1.4;
+    }
+
+    .family-parents-line span {
+      font-style: italic;
+      color: var(--champagne-gold);
+      font-weight: 600;
+    }
+
+    .weds-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 12px auto;
+      max-width: 240px;
+    }
+
+    .weds-divider::before,
+    .weds-divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(198, 163, 85, 0.6), transparent);
+    }
+
+    .weds-word {
+      font-family: var(--font-script);
+      font-size: 1.85rem;
+      color: var(--blush-deep);
+      line-height: 1;
+      padding: 0 4px;
+    }
+
     .save-date-pill {
       display: inline-flex;
       align-items: center;
@@ -501,7 +571,7 @@
     }
 
     /* ==========================================================================
-       7. COUNTDOWN TIMER (FULL-WIDTH GRID ON MOBILE)
+       8. COUNTDOWN TIMER (FULL-WIDTH GRID ON MOBILE)
        ========================================================================== */
     .floating-heart-beat {
       animation: heartFloatBeat 2s ease-in-out infinite;
@@ -564,7 +634,7 @@
     }
 
     /* ==========================================================================
-       8. WEDDING EVENTS SECTION (THE WEDDING & WEDDING RECEPTION)
+       9. WEDDING VENUES SECTION (THE WEDDING & WEDDING RECEPTION)
        ========================================================================== */
     .section-header {
       text-align: center;
@@ -722,7 +792,7 @@
     }
 
     /* ==========================================================================
-       9. FINAL INVITATION FOOTER
+       10. FINAL INVITATION FOOTER
        ========================================================================== */
     .closing-card {
       width: 100%;
@@ -759,7 +829,7 @@
       margin-bottom: 4px;
     }
 
-    .closing-couple {
+    .closing-family {
       font-family: var(--font-script);
       font-size: clamp(2.15rem, 8.2vw, 3rem);
       color: var(--blush-deep);
@@ -768,7 +838,7 @@
     }
 
     /* ==========================================================================
-       10. FLOATING MUSIC CONTROLLER BUTTON
+       11. FLOATING MUSIC CONTROLLER BUTTON
        ========================================================================== */
     .music-btn {
       position: fixed;
@@ -801,7 +871,7 @@
     }
 
     /* ==========================================================================
-       11. SCROLL REVEAL ANIMATION
+       12. SCROLL REVEAL ANIMATION
        ========================================================================== */
     .reveal {
       opacity: 0;
@@ -882,7 +952,7 @@
     </a>
     <div class="nav-links">
       <a href="#home" class="active">Invite</a>
-      <a href="#events">Events</a>
+      <a href="#venues">Venues</a>
     </div>
   </nav>
 
@@ -923,7 +993,7 @@
       </h1>
 
       <p class="hero-subtext">
-        Together with our families, we invite you to celebrate our special day.
+        Together with our families, we cordially invite you to celebrate our special day.
       </p>
 
       <!-- Romantic Polaroid Couple Photo Frame -->
@@ -936,6 +1006,26 @@
           />
         </div>
         <div class="polaroid-caption">Forever starts here ♥</div>
+      </div>
+
+      <!-- Parents & Family Lineage Section -->
+      <div class="formal-family-box" aria-label="Couple and Family Details">
+        <div class="formal-blessings">With the Blessings of Our Parents</div>
+
+      
+         <div>
+          <div class="family-person-name">Vishnupriya</div>
+          <div class="family-parents-line"><span>d/o</span> Padmakumar &amp; Latha</div>
+        </div>
+
+        <div class="weds-divider">
+          <span class="weds-word">weds</span>
+        </div>
+  <div>
+          <div class="family-person-name">Amarjith</div>
+          <div class="family-parents-line"><span>s/o</span> Harinarayanan &amp; Devi</div>
+        </div>
+       
       </div>
 
       <!-- Wedding Date Badge -->
@@ -972,16 +1062,16 @@
     </section>
 
     <!-- ======================================================================
-         WEDDING EVENTS SECTION (THE WEDDING & WEDDING RECEPTION)
+         WEDDING VENUES SECTION
          ====================================================================== -->
-    <section id="events" class="reveal">
+    <section id="venues" class="reveal">
       <div class="section-header">
         <span class="section-tag">Save The Dates</span>
         <h2 class="section-title">Wedding Celebrations</h2>
       </div>
 
       <div class="events-grid">
-        <!-- EVENT CARD 1: THE WEDDING -->
+        <!-- CARD 1: THE WEDDING -->
         <article class="event-card">
           <div>
             <span class="event-badge">💍 Muhurtham &amp; Ceremony</span>
@@ -991,7 +1081,7 @@
             <div class="venue-block">
               <div class="venue-role">Main Wedding Ceremony</div>
               <div class="venue-name">Guruvayur Temple, Guruvayur</div>
-              <p class="venue-time">🕒 9:30 AM</p>
+              <p class="venue-time">🕒 9:30 AM - 10:30 AM</p>
               <a
                 class="map-btn"
                 href="https://www.google.com/maps/search/?api=1&query=Guruvayur+Temple+Guruvayur"
@@ -1005,6 +1095,7 @@
             <div class="venue-block" style="margin-bottom: 0;">
               <div class="venue-role">Wedding Function Venue</div>
               <div class="venue-name">Kurumboor Mana, Guruvayur</div>
+              <p class="venue-time">🕒 11 AM</p>
               <a
                 class="map-btn secondary"
                 href="https://www.google.com/maps/search/?api=1&query=Kurumboor+Mana+Guruvayur"
@@ -1017,7 +1108,7 @@
           </div>
         </article>
 
-        <!-- EVENT CARD 2: WEDDING RECEPTION -->
+        <!-- CARD 2: WEDDING RECEPTION -->
         <article class="event-card">
           <div>
             <h3>Wedding Reception</h3>
@@ -1065,8 +1156,8 @@
       </p>
 
       <div class="closing-with-love">With love,</div>
-      <div class="closing-couple">
-        Padmakumar , Latha &amp; Vishnupriya
+      <div class="closing-family">
+        Padmakumar & Latha
       </div>
 
       <!-- Cute Interlocking Wedding Rings & Heart Illustration at Bottom -->
